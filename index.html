@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Rashid | AI Automation Engineer</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  
+  <!-- AOS CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    :root {
+      --dark: #121212;
+      --gray: #2e2e2e;
+      --light-gray: #e0e0e0;
+      --white: #ffffff;
+      --accent: #00bcd4;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      background-color: var(--dark);
+      color: var(--light-gray);
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: var(--gray) !important;
+    }
+
+    .navbar-brand {
+      font-weight: 600;
+      color: var(--accent) !important;
+    }
+
+    .navbar-nav .nav-link {
+      color: var(--light-gray) !important;
+      margin-left: 15px;
+      transition: 0.3s;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: var(--accent) !important;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      color: var(--white);
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 600;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      color: var(--light-gray);
+      margin-bottom: 1.5rem;
+    }
+
+    .btn-custom {
+      background-color: var(--accent);
+      color: #000;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .btn-custom:hover {
+      background-color: #0097a7;
+      color: var(--white);
+    }
+
+    .btn-outline-custom {
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      transition: 0.3s;
+    }
+
+    .btn-outline-custom:hover {
+      background-color: var(--accent);
+      color: #000;
+    }
+
+    /* About */
+    #about {
+      background-color: #1a1a1a;
+    }
+
+    #about h2 {
+      color: var(--accent);
+    }
+
+    .skills-icons i {
+      font-size: 1.7rem;
+      margin-right: 10px;
+      color: var(--accent);
+    }
+
+    /* Projects */
+    #projects {
+      background-color: #181818;
+    }
+
+    .card {
+      background-color: #222;
+      border: none;
+      color: var(--light-gray);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    }
+
+    .card-title {
+      color: var(--white);
+    }
+
+    /* Contact */
+    #contact {
+      background-color: #1c1c1c;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--gray);
+      color: var(--light-gray);
+    }
+
+    footer i {
+      color: var(--accent);
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Ali<span class="text-light">Rashid.dev</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <h1 data-aos="fade-up">Hi, I'm <span style="color: var(--accent);">Ali Rashid</span></h1>
+      <p data-aos="fade-up" data-aos-delay="150">AI Automation Engineer | Machine Learning Enthusiast | Tech Innovator</p>
+      <button class="btn btn-custom m-1">Contact Me</button>
+      <button class="btn btn-outline-custom m-1">View Projects</button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-5">
+    <div class="container" data-aos="fade-right">
+      <div class="text-center">
+        <h2>About Me</h2>
+        <p class="mx-auto" style="max-width: 700px;">
+          I'm an <strong>AI Automation Engineer</strong> passionate about leveraging artificial intelligence to automate real-world workflows, streamline business operations, and build scalable solutions.  
+          My expertise lies in AI model integration, machine learning pipelines, and developing intelligent automation tools that enhance productivity and innovation.
+        </p>
+        <h5>Skills</h5>
+        <p class="skills-icons">
+          <i class="fa-brands fa-python"></i> 
+          <i class="fa-brands fa-js"></i>
+          <i class="fa-solid fa-brain"></i>
+          <i class="fa-solid fa-robot"></i>
+          <i class="fa-solid fa-database"></i>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4" data-aos="fade-up">My Projects</h2>
+      <div class="row g-4">
+        
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card shadow-sm">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="AI Chatbot System">
+            <div class="card-body">
+              <h5 class="card-title">AI Chatbot System</h5>
+              <p class="card-text">Developed an NLP-based chatbot integrated with automation workflows to handle client queries efficiently.</p>
+              <a href="#" class="btn btn-outline-custom">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card shadow-sm">
+            <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Automation Dashboard">
+            <div class="card-body">
+              <h5 class="card-title">Automation Dashboard</h5>
+              <p class="card-text">A real-time analytics dashboard for monitoring automation scripts, logs, and AI system performance.</p>
+              <a href="#" class="btn btn-outline-custom">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+          <div class="card shadow-sm">
+            <img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Predictive Maintenance Model">
+            <div class="card-body">
+              <h5 class="card-title">Predictive Maintenance Model</h5>
+              <p class="card-text">Built a predictive AI model that forecasts equipment failures using IoT sensor data and machine learning.</p>
+              <a href="#" class="btn btn-outline-custom">View</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5">
+    <div class="container" data-aos="fade-up">
+      <h2 class="text-center mb-4" style="color: var(--accent);">Contact Me</h2>
+      <form class="row g-3">
+        <div class="col-md-6">
+          <input type="text" class="form-control bg-dark text-white border-secondary" placeholder="Your Name">
+        </div>
+        <div class="col-md-6">
+          <input type="email" class="form-control bg-dark text-white border-secondary" placeholder="Your Email">
+        </div>
+        <div class="col-12">
+          <textarea class="form-control bg-dark text-white border-secondary" rows="4" placeholder="Your Message"></textarea>
+        </div>
+        <div class="col-12 text-center">
+          <button type="submit" class="btn btn-custom">Send <i class="fa fa-paper-plane"></i></button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-3">
+    <p>&copy; 2025 Ali Rashid | Built with <i class="fa fa-heart"></i> & Automation</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+</body>
+</html>
